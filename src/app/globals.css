@@ -1,10 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 /* Optional: Set the font globally for all elements */
 html {
-  font-family: 'Press Start 2P', sans-serif;
+  font-family: var(--font-press-start), sans-serif;
 }
