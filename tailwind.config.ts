@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        pressStart: ["'Press Start 2P'", "sans-serif"],
+        pressStart: ["var(--font-press-start)", "sans-serif"],
       },
     },
   },
